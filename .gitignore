@@ -1,0 +1,12 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+chromaDB/*
+etc/*
+share/*
+*.png
+report.html
+*jpeg
+*.sqlite3
+models/*
+chromaDB/*
+chroma_db/*
+*pdf
